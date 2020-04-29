@@ -1,1 +1,3 @@
-Welcome to the TWIST wiki!
+# Welcome to the TWIST wiki!
+
+[Setup in Clion](Setup.md)
