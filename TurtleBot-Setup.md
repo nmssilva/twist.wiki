@@ -29,4 +29,4 @@ http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
 Clone to workspace and build from source the following nodes:
 * https://github.com/ROBOTIS-GIT/turtlebot3;
 * https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git;
-* git clone https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git;
+* https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git;
