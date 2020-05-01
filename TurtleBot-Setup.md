@@ -37,4 +37,5 @@ Clone to workspace and build from source the following nodes:
 
 ## Resources:
 http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/#overview
+
 http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
