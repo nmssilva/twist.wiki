@@ -4,7 +4,7 @@ TurtleBot is a low-cost, personal robot kit with open-source software. TurtleBot
 
 The TurtleBot kit consists of a mobile base, 2D/3D distance sensor, laptop computer or SBC(Single Board Computer), and the TurtleBot mounting hardware kit. In addition to the TurtleBot kit, users can download the TurtleBot SDK from the ROS wiki. TurtleBot is designed to be easy to buy, build, and assemble, using off the shelf consumer products and parts that easily can be created from standard materials. As an entry level mobile robotics platform, TurtleBot has many of the same capabilities of the company’s larger robotics platforms, like PR2.
 
-TurtleBot is also the selected HW platform **(pends confirmation)** for the **TWIST** project.
+TurtleBot is also the selected HW platform **(pends confirmation)** for the **TWIST** project. OpenCR or Raspberry are both alternatives for robot-side hw.
 
 ## TurtleBot 2
 
