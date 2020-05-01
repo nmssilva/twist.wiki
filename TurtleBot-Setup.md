@@ -16,7 +16,8 @@ http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
 
 ### Important notes:
 
-* There should be a workstation, and a turtlebot machine;
+* There should be a workstation (SBC - single board computer) and a turtlebot machine. When the 
+bot is the running the ROS master:
 * On turtlebot, ROS master and ROS hostname? has the ip of the bot:
   * echo export ROS_MASTER_URI=http://IP_OF_TURTLEBOT:11311 >> ~/.bashrc;
   * echo export ROS_HOSTNAME=IP_OF_TURTLEBOT >> ~/.bashrc;
@@ -30,3 +31,8 @@ Clone to workspace and build from source the following nodes:
 * https://github.com/ROBOTIS-GIT/turtlebot3;
 * https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git;
 * https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git;
+
+
+## Resources:
+http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/#overview
+http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
