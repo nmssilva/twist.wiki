@@ -15,6 +15,8 @@ TurtleBot2 consists of an Yujin Kobuki base, a 2,200mAh battery pack, a Kinect s
 http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
 
 ### Important notes:
+Paragraph below is against what I found here: http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/ 
+Need to clarify.
 
 * There should be a workstation (SBC - single board computer) and a turtlebot machine. When the 
 bot is the running the ROS master:
