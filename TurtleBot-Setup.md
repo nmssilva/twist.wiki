@@ -13,3 +13,13 @@ TurtleBot2 consists of an Yujin Kobuki base, a 2,200mAh battery pack, a Kinect s
 ## SDK setup
 
 http://wiki.ros.org/Robots/TurtleBot/SDK%20Setup
+
+### Important notes:
+
+* There should be a workstation, and a turtlebot machine;
+* On turtlebot, ROS master and ROS hostname? has the ip of the bot:
+  * echo export ROS_MASTER_URI=http://IP_OF_TURTLEBOT:11311 >> ~/.bashrc;
+  * echo export ROS_HOSTNAME=IP_OF_TURTLEBOT >> ~/.bashrc;
+* On the workstation, ROS master has ip of the turtlebot, ROS hostname? has the ip of the workstation;
+  * echo export ROS_MASTER_URI=http://IP_OF_TURTLEBOT:11311 >> ~/.bashrc;
+  * echo export ROS_HOSTNAME=IP_OF_WORKSTATION >> ~/.bashrc;
