@@ -18,6 +18,7 @@
 | REQ__02.04 | Shall be able to display information, to help the user, on a mobile Application | 08-05-20    |
 | REQ__02.05 | Shall implement a webserver in the ROBOT or OUTSIDE(machimbombo?) to provide information to Android/IOS/Web client - such as providing a jabra on request | 08-05-20    |
 | REQ__02.06 | Shall deliver jabras to users requesting to the webserver (providing they give their location) | 08-05-20    |
+| REQ__02.06 | Shall share the RVIZ directly to the Application/Webserver - augmented reality! | 08-05-20    |
 | SEQ__03    | **Speech**    |
 | REQ__03.01 | Shall be able to speak to the user |  07-05-20    |
 | REQ__03.02 | Shall speak the floor of a meeting room, if not on the assigned floor |  07-05-20    |
