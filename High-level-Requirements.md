@@ -22,3 +22,7 @@
 | REQ__03.01 | Shall be able to speak to the user |  07-05-20    |
 | REQ__03.02 | Shall speak the floor of a meeting room, if not on the assigned floor |  07-05-20    |
 | REQ__03.03 | Shall speak the floor of a person workplace, if not on the assigned floor |  07-05-20    |
+| SEQ__04    | **Payload**    |
+| REQ__04.01 | Shall be able to detect and save the number of jabras available |  08-05-20    |
+| REQ__04.02 | Shall be able to schedule the delivery of jabras |  08-05-20    |
+| REQ__04.03 | Shall be able to deliver markers |  08-05-20    |
