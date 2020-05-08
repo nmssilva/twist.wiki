@@ -11,7 +11,7 @@
 | REQ__01.08 | Shall be able to go accurately between point A and B |  07-05-20    |
 | REQ__01.09 | Shall be able to move accurately front and backwards a certain distance and rotate accurately a certain angle |  07-05-20    |
 | REQ__01.09 | Shall be able to be controllable using a XBOX/PS remote control |  08-05-20    |
-| **SEQ__02 **   | **Connectivity**    |
+| **SEQ__02**   | **Connectivity**    |
 | REQ__02.01 | Shall be able to interact from a remote terminal (ROS node) |  07-05-20    |
 | REQ__02.02 | Shall be able to read data from PULSAR |  07-05-20    |
 | REQ__02.03 | Shall connect to a mobile Application | 07-05-20    |
